@@ -1,0 +1,11 @@
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+J:\admin\Documents\Visual Studio 2022\simple_calculator\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
